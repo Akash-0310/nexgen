@@ -1,13 +1,32 @@
 import { useState } from 'react';
 import AnimateOnScroll from '../components/AnimateOnScroll';
 import { ParticleField } from '../components/Illustrations';
-import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaPaperPlane } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaPaperPlane, FaBriefcase, FaUserTie, FaNewspaper, FaLifeRing, FaComments, FaFileSignature, FaRocket } from 'react-icons/fa';
 
 const contactInfo = [
   { icon: <FaMapMarkerAlt />, title: 'Office', lines: ['123 Innovation Drive', 'San Francisco, CA 94105'] },
   { icon: <FaPhone />, title: 'Phone', lines: ['+1 (555) 123-4567', '+1 (555) 987-6543'] },
-  { icon: <FaEnvelope />, title: 'Email', lines: ['hello@nexgen.com', 'support@nexgen.com'] },
+  { icon: <FaEnvelope />, title: 'Email', lines: ['hello@nexggen.com', 'support@nexggen.com'] },
   { icon: <FaClock />, title: 'Hours', lines: ['Mon - Fri: 9AM - 6PM', 'Sat - Sun: Closed'] },
+];
+
+const offices = [
+  { city: 'San Francisco', role: 'Global Headquarters', lines: ['123 Innovation Drive', 'San Francisco, CA 94105'] },
+  { city: 'London', role: 'EMEA Office', lines: ['48 Shoreditch High St', 'London, E1 6JQ, UK'] },
+  { city: 'Singapore', role: 'APAC Office', lines: ['12 Marina Boulevard', 'Singapore 018982'] },
+];
+
+const departments = [
+  { icon: <FaBriefcase />, title: 'New Business', desc: 'Have a project to discuss? Our solutions team will scope it with you.', email: 'sales@nexggen.com' },
+  { icon: <FaLifeRing />, title: 'Support', desc: 'Already a client and need a hand? Our support desk is here 24/7.', email: 'support@nexggen.com' },
+  { icon: <FaUserTie />, title: 'Careers', desc: 'Want to join the team? Send us your portfolio and say hello.', email: 'careers@nexggen.com' },
+  { icon: <FaNewspaper />, title: 'Press & Media', desc: 'For interviews, speaking, and media kits, reach our comms team.', email: 'press@nexggen.com' },
+];
+
+const steps = [
+  { icon: <FaComments />, title: '1. We Listen', desc: 'Within one business day we reach out to learn about your goals, timeline, and budget.' },
+  { icon: <FaFileSignature />, title: '2. We Propose', desc: 'You receive a clear, no-obligation proposal outlining scope, approach, and pricing.' },
+  { icon: <FaRocket />, title: '3. We Build', desc: 'Once we\'re aligned, your dedicated team kicks off and keeps you in the loop every step.' },
 ];
 
 export default function Contact() {
@@ -87,7 +106,7 @@ export default function Contact() {
                 <div className="contact__office-image glass-card" style={{ padding: 0, overflow: 'hidden' }}>
                   <img
                     src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&h=280&fit=crop"
-                    alt="NexGen office"
+                    alt="Nexggen office"
                     loading="lazy"
                     style={{ width: '100%', height: '200px', objectFit: 'cover', borderRadius: '20px 20px 0 0' }}
                   />
@@ -172,8 +191,92 @@ export default function Contact() {
         </div>
       </section>
 
-      {/* Map / Office section */}
+      {/* Departments */}
       <section className="section section--accent">
+        <div className="container">
+          <AnimateOnScroll variant="fade-up">
+            <div className="section__header">
+              <span className="section__badge">Reach the Right Team</span>
+              <h2 className="section__title">Talk to a Department</h2>
+              <p className="section__subtitle">
+                Skip the runaround — get straight to the people who can help you fastest.
+              </p>
+            </div>
+          </AnimateOnScroll>
+          <div className="services__grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
+            {departments.map((item, i) => (
+              <AnimateOnScroll key={item.title} delay={i * 100} variant={i % 2 === 0 ? 'fade-up' : 'scale'}>
+                <div className="glass-card service-card service-card--animated">
+                  <div className="service-card__icon service-card__icon--animated">{item.icon}</div>
+                  <h3 className="service-card__title">{item.title}</h3>
+                  <p className="service-card__desc">{item.desc}</p>
+                  <a href={`mailto:${item.email}`} className="featured-card__link">{item.email}</a>
+                </div>
+              </AnimateOnScroll>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* What happens next */}
+      <section className="section">
+        <div className="container">
+          <AnimateOnScroll variant="fade-up">
+            <div className="section__header">
+              <span className="section__badge">What Happens Next</span>
+              <h2 className="section__title">From Hello to Kickoff</h2>
+              <p className="section__subtitle">
+                No mystery, no pressure. Here's exactly what to expect after you hit send.
+              </p>
+            </div>
+          </AnimateOnScroll>
+          <div className="services__grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
+            {steps.map((step, i) => (
+              <AnimateOnScroll key={step.title} delay={i * 130} variant="fade-up">
+                <div className="glass-card service-card service-card--animated">
+                  <div className="service-card__icon service-card__icon--animated">{step.icon}</div>
+                  <h3 className="service-card__title">{step.title}</h3>
+                  <p className="service-card__desc">{step.desc}</p>
+                </div>
+              </AnimateOnScroll>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Global offices */}
+      <section className="section section--accent">
+        <div className="container">
+          <AnimateOnScroll variant="fade-up">
+            <div className="section__header">
+              <span className="section__badge">Worldwide</span>
+              <h2 className="section__title">Our Global Offices</h2>
+              <p className="section__subtitle">
+                Three hubs across three continents mean there's always someone awake to help.
+              </p>
+            </div>
+          </AnimateOnScroll>
+          <div className="services__grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
+            {offices.map((office, i) => (
+              <AnimateOnScroll key={office.city} delay={i * 120} variant="scale">
+                <div className="glass-card contact-info-card contact-info-card--animated">
+                  <div className="contact-info-card__icon"><FaMapMarkerAlt /></div>
+                  <div>
+                    <h3>{office.city}</h3>
+                    <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', marginBottom: '8px' }}>{office.role}</p>
+                    {office.lines.map((line) => (
+                      <p key={line}>{line}</p>
+                    ))}
+                  </div>
+                </div>
+              </AnimateOnScroll>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Map / Office section */}
+      <section className="section">
         <div className="container">
           <AnimateOnScroll variant="fade-up">
             <div className="section__header">

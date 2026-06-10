@@ -8,6 +8,7 @@ const navLinks = [
   { name: 'Home', path: '/' },
   { name: 'About', path: '/about' },
   { name: 'Resources', path: '/resources' },
+  { name: 'Pricing', path: '/pricing' },
   { name: 'FAQ', path: '/faq' },
   { name: 'Contact', path: '/contact' },
 ];
@@ -33,7 +34,7 @@ export default function Navbar() {
       <div className="navbar__container">
         <Link to="/" className="navbar__logo">
           <div className="navbar__logo-icon">N</div>
-          <span>NexGen</span>
+          <span>Nexggen</span>
         </Link>
 
         <div className={`navbar__links ${isOpen ? 'navbar__links--open' : ''}`}>
@@ -46,7 +47,7 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link to="/contact" className="btn btn--primary navbar__cta-mobile">
+          <Link to="/pricing" className="btn btn--primary navbar__cta-mobile">
             Get Started
           </Link>
         </div>
@@ -55,7 +56,7 @@ export default function Navbar() {
           <button onClick={toggleTheme} className="navbar__theme-toggle" aria-label="Toggle theme">
             {darkMode ? <BsSunFill /> : <BsMoonFill />}
           </button>
-          <Link to="/contact" className="btn btn--primary navbar__cta">
+          <Link to="/pricing" className="btn btn--primary navbar__cta">
             Get Started
           </Link>
           <button

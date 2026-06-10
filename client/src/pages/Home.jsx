@@ -1,16 +1,8 @@
 import { Link } from 'react-router-dom';
 import AnimateOnScroll from '../components/AnimateOnScroll';
 import { ParticleField } from '../components/Illustrations';
-import { FaCode, FaMobileAlt, FaCloud, FaChartLine, FaShieldAlt, FaHeadset, FaArrowRight } from 'react-icons/fa';
-
-const services = [
-  { icon: <FaCode />, title: 'Web Development', desc: 'Custom websites and web applications built with modern technologies for optimal performance.', img: 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&fit=crop' },
-  { icon: <FaMobileAlt />, title: 'Mobile Apps', desc: 'Native and cross-platform mobile applications that deliver seamless user experiences.', img: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop' },
-  { icon: <FaCloud />, title: 'Cloud Solutions', desc: 'Scalable cloud infrastructure and migration services for growing businesses.', img: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop' },
-  { icon: <FaChartLine />, title: 'Digital Strategy', desc: 'Data-driven strategies to help your business grow and stay ahead of competition.', img: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop' },
-  { icon: <FaShieldAlt />, title: 'Cybersecurity', desc: 'Comprehensive security solutions to protect your digital assets and data.', img: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop' },
-  { icon: <FaHeadset />, title: '24/7 Support', desc: 'Round-the-clock technical support to keep your operations running smoothly.', img: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&h=400&fit=crop' },
-];
+import { FaChartLine, FaHeadset, FaArrowRight, FaRocket, FaUsers, FaAward, FaHandshake, FaLightbulb, FaSearch, FaPencilRuler, FaCogs, FaCheckCircle, FaShoppingCart, FaHeartbeat, FaUniversity, FaGraduationCap, FaIndustry } from 'react-icons/fa';
+import { services } from '../data/services';
 
 const stats = [
   { number: '500+', label: 'Projects Delivered' },
@@ -20,9 +12,37 @@ const stats = [
 ];
 
 const testimonials = [
-  { name: 'Sarah Johnson', role: 'CEO, TechVault', text: 'NexGen transformed our digital presence completely. Their team delivered beyond our expectations with a solution that drove 40% more engagement.', img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&crop=face' },
-  { name: 'Michael Chen', role: 'CTO, DataFlow', text: 'The cloud migration was seamless. NexGen\'s expertise saved us months of work and significantly reduced our infrastructure costs.', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face' },
-  { name: 'Emily Rodriguez', role: 'Founder, GreenLeaf', text: 'Working with NexGen was a game-changer. They understood our vision and built an app that our users absolutely love.', img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&fit=crop&crop=face' },
+  { name: 'Sarah Johnson', role: 'CEO, TechVault', text: 'Nexggen transformed our digital presence completely. Their team delivered beyond our expectations with a solution that drove 40% more engagement.', img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&crop=face' },
+  { name: 'Michael Chen', role: 'CTO, DataFlow', text: 'The cloud migration was seamless. Nexggen\'s expertise saved us months of work and significantly reduced our infrastructure costs.', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face' },
+  { name: 'Emily Rodriguez', role: 'Founder, GreenLeaf', text: 'Working with Nexggen was a game-changer. They understood our vision and built an app that our users absolutely love.', img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&fit=crop&crop=face' },
+  { name: 'David Park', role: 'VP Engineering, CloudNine', text: 'Their engineering rigor is unmatched. We shipped a complex platform six weeks ahead of schedule with zero critical bugs at launch.', img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&h=120&fit=crop&crop=face' },
+  { name: 'Aisha Bello', role: 'Head of Product, PixelForge', text: 'From discovery to launch, Nexggen felt like an extension of our own team. The communication and transparency were exceptional throughout.', img: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=120&h=120&fit=crop&crop=face' },
+  { name: 'Tom Becker', role: 'COO, NovaByte', text: 'The cybersecurity audit they ran uncovered issues our previous vendor missed for years. We sleep much better at night now.', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=120&h=120&fit=crop&crop=face' },
+];
+
+const whyUs = [
+  { icon: <FaRocket />, title: 'Fast Delivery', desc: 'Agile sprints and a senior team mean we ship production-ready work in weeks, not quarters — without cutting corners.' },
+  { icon: <FaUsers />, title: 'Dedicated Teams', desc: 'You get a focused, cross-functional squad that learns your business inside out and stays with you for the long haul.' },
+  { icon: <FaAward />, title: 'Award-Winning Work', desc: 'Our projects have earned recognition for design, engineering, and measurable business impact across industries.' },
+  { icon: <FaHandshake />, title: 'True Partnership', desc: 'No black boxes. Transparent pricing, shared roadmaps, and honest advice — even when it means recommending less.' },
+  { icon: <FaLightbulb />, title: 'Innovation First', desc: 'We bring proven patterns plus the latest in AI, cloud, and automation to keep you ahead of your competition.' },
+  { icon: <FaHeadset />, title: 'Always-On Support', desc: 'Round-the-clock monitoring and a real human on call. We treat your uptime as seriously as you do.' },
+];
+
+const process = [
+  { icon: <FaSearch />, title: '01 · Discover', desc: 'We dig into your goals, users, and constraints to define exactly what success looks like before a line of code is written.' },
+  { icon: <FaPencilRuler />, title: '02 · Design', desc: 'Wireframes, prototypes, and design systems turn the strategy into something you can see, click, and validate.' },
+  { icon: <FaCogs />, title: '03 · Build', desc: 'Our engineers ship in tight, reviewable increments with automated testing and continuous integration baked in.' },
+  { icon: <FaCheckCircle />, title: '04 · Launch & Grow', desc: 'We deploy with confidence, monitor everything, and keep iterating based on real-world data and your feedback.' },
+];
+
+const industries = [
+  { icon: <FaShoppingCart />, title: 'E-Commerce & Retail', desc: 'High-converting storefronts, headless commerce, and inventory platforms built to scale through peak demand.' },
+  { icon: <FaHeartbeat />, title: 'Healthcare', desc: 'HIPAA-conscious patient portals, telehealth tools, and data systems that put privacy and reliability first.' },
+  { icon: <FaUniversity />, title: 'Finance & Fintech', desc: 'Secure, compliant platforms for payments, lending, and analytics — engineered for trust at every layer.' },
+  { icon: <FaGraduationCap />, title: 'Education', desc: 'Engaging learning platforms and content tools that reach students anywhere, on any device.' },
+  { icon: <FaIndustry />, title: 'Manufacturing & IoT', desc: 'Connected-device dashboards and automation that turn factory-floor data into operational decisions.' },
+  { icon: <FaChartLine />, title: 'SaaS & Startups', desc: 'From MVP to Series B, we help product teams move fast and build infrastructure that won\'t buckle later.' },
 ];
 
 const logos = ['TechVault', 'DataFlow', 'GreenLeaf', 'CloudNine', 'PixelForge', 'NovaByte'];
@@ -41,7 +61,7 @@ export default function Home() {
         <div className="container hero__split">
           <div className="hero__text">
             <AnimateOnScroll variant="fade-right">
-              <span className="hero__badge">Welcome to NexGen Solutions</span>
+              <span className="hero__badge">Welcome to Nexggen Solutions</span>
             </AnimateOnScroll>
             <AnimateOnScroll variant="fade-right" delay={100}>
               <h1 className="hero__title">
@@ -123,7 +143,7 @@ export default function Home() {
           <div className="services__grid">
             {services.map((service, i) => (
               <AnimateOnScroll key={service.title} delay={i * 100} variant={i % 2 === 0 ? 'fade-up' : 'scale'}>
-                <div className="glass-card service-card service-card--with-image service-card--animated">
+                <Link to={`/services/${service.slug}`} className="glass-card service-card service-card--with-image service-card--animated detail-link-card">
                   <div className="service-card__image">
                     <img src={service.img} alt={service.title} loading="lazy" />
                     <div className="service-card__image-overlay"></div>
@@ -132,6 +152,33 @@ export default function Home() {
                   <h3 className="service-card__title">{service.title}</h3>
                   <p className="service-card__desc">{service.desc}</p>
                   <span className="service-card__arrow"><FaArrowRight /></span>
+                </Link>
+              </AnimateOnScroll>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us Section */}
+      <section className="section section--accent">
+        <div className="container">
+          <AnimateOnScroll variant="fade-up">
+            <div className="section__header">
+              <span className="section__badge">Why Nexggen</span>
+              <h2 className="section__title">Built Around Your Success</h2>
+              <p className="section__subtitle">
+                We're not just another agency. We're the team that obsesses over your outcomes as
+                much as you do — and has the track record to back it up.
+              </p>
+            </div>
+          </AnimateOnScroll>
+          <div className="services__grid">
+            {whyUs.map((item, i) => (
+              <AnimateOnScroll key={item.title} delay={i * 100} variant={i % 2 === 0 ? 'fade-up' : 'scale'}>
+                <div className="glass-card service-card service-card--animated">
+                  <div className="service-card__icon service-card__icon--animated">{item.icon}</div>
+                  <h3 className="service-card__title">{item.title}</h3>
+                  <p className="service-card__desc">{item.desc}</p>
                 </div>
               </AnimateOnScroll>
             ))}
@@ -172,6 +219,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Process Section */}
+      <section className="section">
+        <div className="container">
+          <AnimateOnScroll variant="fade-up">
+            <div className="section__header">
+              <span className="section__badge">How We Work</span>
+              <h2 className="section__title">A Process That Removes Surprises</h2>
+              <p className="section__subtitle">
+                Four clear stages, constant communication, and no big-bang reveals. You'll always
+                know where your project stands and what comes next.
+              </p>
+            </div>
+          </AnimateOnScroll>
+          <div className="services__grid">
+            {process.map((step, i) => (
+              <AnimateOnScroll key={step.title} delay={i * 120} variant="fade-up">
+                <div className="glass-card service-card service-card--animated">
+                  <div className="service-card__icon service-card__icon--animated">{step.icon}</div>
+                  <h3 className="service-card__title">{step.title}</h3>
+                  <p className="service-card__desc">{step.desc}</p>
+                </div>
+              </AnimateOnScroll>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section className="section">
         <div className="container">
@@ -186,7 +260,7 @@ export default function Home() {
           </AnimateOnScroll>
           <div className="testimonials__grid">
             {testimonials.map((t, i) => (
-              <AnimateOnScroll key={t.name} delay={i * 150} variant={['fade-right', 'fade-up', 'fade-left'][i]}>
+              <AnimateOnScroll key={t.name} delay={(i % 3) * 150} variant={['fade-right', 'fade-up', 'fade-left'][i % 3]}>
                 <div className="glass-card testimonial-card testimonial-card--animated">
                   <div className="testimonial-card__quote">"</div>
                   <p className="testimonial-card__text">{t.text}</p>
@@ -200,6 +274,33 @@ export default function Home() {
                   <div className="testimonial-card__stars">
                     {'★★★★★'}
                   </div>
+                </div>
+              </AnimateOnScroll>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Industries Section */}
+      <section className="section section--accent">
+        <div className="container">
+          <AnimateOnScroll variant="fade-up">
+            <div className="section__header">
+              <span className="section__badge">Industries</span>
+              <h2 className="section__title">Expertise Across Sectors</h2>
+              <p className="section__subtitle">
+                A decade of shipping software has taught us the language, regulations, and rhythms of
+                the industries we serve. We hit the ground running.
+              </p>
+            </div>
+          </AnimateOnScroll>
+          <div className="services__grid">
+            {industries.map((item, i) => (
+              <AnimateOnScroll key={item.title} delay={i * 100} variant={i % 2 === 0 ? 'scale' : 'fade-up'}>
+                <div className="glass-card service-card service-card--animated">
+                  <div className="service-card__icon service-card__icon--animated">{item.icon}</div>
+                  <h3 className="service-card__title">{item.title}</h3>
+                  <p className="service-card__desc">{item.desc}</p>
                 </div>
               </AnimateOnScroll>
             ))}

@@ -2459,3 +2459,254 @@ img {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ============================================================
+   Detail pages (services & resources)
+   ============================================================ */
+.detail-link-card {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.detail-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 18px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.detail-back:hover {
+  color: var(--blue-600);
+  transform: translateX(-3px);
+}
+
+.detail-badge-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.detail-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 24px;
+}
+
+.detail-list-card {
+  position: sticky;
+  top: 100px;
+}
+.detail-list-card__title {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.check-list li svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--blue-500);
+  font-size: 1.05rem;
+}
+
+@media (max-width: 768px) {
+  .detail-list-card {
+    position: static;
+  }
+}
+
+/* ============================================================
+   Topic article list
+   ============================================================ */
+.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.article-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.article-item:hover {
+  transform: translateX(6px);
+  box-shadow: var(--card-hover-shadow);
+}
+.article-item__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+}
+.article-item__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.article-item__title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.article-item__time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.article-item__arrow {
+  color: var(--blue-500);
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+.article-item:hover .article-item__arrow {
+  transform: translateX(4px);
+}
+
+/* ============================================================
+   Pricing
+   ============================================================ */
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 32px;
+  position: relative;
+  height: 100%;
+}
+.pricing-card--popular {
+  border: 1.5px solid var(--blue-500);
+  box-shadow: 0 20px 60px rgba(59, 130, 246, 0.25);
+}
+@media (min-width: 900px) {
+  .pricing-card--popular {
+    transform: scale(1.04);
+  }
+}
+.pricing-card__badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #fff;
+  white-space: nowrap;
+  background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
+}
+.pricing-card__name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+.pricing-card__tagline {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  min-height: 42px;
+  margin-bottom: 18px;
+}
+.pricing-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+.pricing-card__currency {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.pricing-card__amount {
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--blue-400), var(--blue-700));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.pricing-card__period {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.pricing-card__billing {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  min-height: 20px;
+}
+.pricing-card__features {
+  margin-top: 26px;
+  margin-bottom: 0;
+}
+.pricing-card__features li {
+  font-size: 0.92rem;
+}
+
+.pricing-faq {
+  padding: 24px 28px;
+  margin-bottom: 16px;
+}
+.pricing-faq__q {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+.pricing-faq__a {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}

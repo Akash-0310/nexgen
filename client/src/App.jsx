@@ -8,6 +8,10 @@ import About from './pages/About';
 import FAQ from './pages/FAQ';
 import Resources from './pages/Resources';
 import Contact from './pages/Contact';
+import ServiceDetail from './pages/ServiceDetail';
+import ResourceDetail from './pages/ResourceDetail';
+import TopicDetail from './pages/TopicDetail';
+import Pricing from './pages/Pricing';
 
 function App() {
   useEffect(() => {
@@ -39,6 +43,10 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/resources" element={<Resources />} />
+          <Route path="/resources/:slug" element={<ResourceDetail />} />
+          <Route path="/services/:slug" element={<ServiceDetail />} />
+          <Route path="/topics/:slug" element={<TopicDetail />} />
+          <Route path="/pricing" element={<Pricing />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>

@@ -1,10 +1,10 @@
-# NexGen — Digital Services Company Website
+# Nexggen — Digital Services Company Website
 
 A polished, modern website for a technology services company — the kind of site that wins the meeting before the meeting.
 
 ## What it is
 
-NexGen is a full marketing website for a digital services firm that offers things like web development, mobile apps, cloud solutions, digital strategy, cybersecurity, and ongoing support. It's built to do what the best agency sites do: explain the work clearly, prove credibility at a glance, and make it easy for a prospect to start a conversation.
+Nexggen is a full marketing website for a digital services firm that offers things like web development, mobile apps, cloud solutions, digital strategy, cybersecurity, and ongoing support. It's built to do what the best agency sites do: explain the work clearly, prove credibility at a glance, and make it easy for a prospect to start a conversation.
 
 Visitors arrive, understand what the company does within seconds, see who they've worked with and what those clients say, and leave the site either more convinced or more curious — but never confused.
 
@@ -34,4 +34,4 @@ Visitors arrive, understand what the company does within seconds, see who they'v
 
 ## The idea in one line
 
-NexGen is the website that convinces a CTO you're worth a 30-minute call before you even pick up the phone.
+Nexggen is the website that convinces a CTO you're worth a 30-minute call before you even pick up the phone.

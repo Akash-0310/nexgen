@@ -37,7 +37,7 @@ export default function Footer() {
           <div className="footer__brand">
             <Link to="/" className="navbar__logo">
               <div className="navbar__logo-icon">N</div>
-              <span>NexGen</span>
+              <span>Nexggen</span>
             </Link>
             <p className="footer__description">
               Empowering businesses with cutting-edge digital solutions. We transform ideas into
@@ -76,7 +76,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
-          <p>&copy; {new Date().getFullYear()} NexGen Solutions. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Nexggen Solutions. All rights reserved.</p>
           <div className="footer__bottom-links">
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Service</a>
